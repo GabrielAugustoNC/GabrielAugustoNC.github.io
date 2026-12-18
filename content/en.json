@@ -1,0 +1,246 @@
+{
+  "nav": {
+    "about": "About",
+    "highlights": "Highlights",
+    "experience": "Experience",
+    "tech": "Technologies",
+    "projects": "Projects",
+    "education": "Education",
+    "contact": "Contact",
+    "toggle_theme_dark": "Enable dark theme",
+    "toggle_theme_light": "Enable light theme"
+  },
+  "hero": {
+    "name": "Gabriel Augusto Nunes Carneiro",
+    "role": "Software Engineer · Tech Lead",
+    "tagline": "Developer with ~10 years of experience building web applications. Currently Tech Lead at Unimed, working with .NET, Angular and microservices.",
+    "cta_linkedin": "LinkedIn",
+    "cta_github": "GitHub",
+    "cta_contact": "Contact",
+    "photo_alt": "Photo of Gabriel Augusto Nunes Carneiro"
+  },
+  "about": {
+    "title": "About",
+    "summary": "Developer with about 10 years of experience building web applications, currently Tech Lead at Unimed on Notus, a billing and auditing platform under the Brazilian TISS standard. I work across .NET backend, Angular frontend and message-driven microservices, guided by best practices, agile methods and process automation. I enjoy challenges, learning new technologies and delivering real value to companies and people.",
+    "stats": [
+      { "value": 10, "prefix": "~", "suffix": " yrs", "label": "of experience" },
+      { "value": 20, "prefix": "~", "suffix": " devs", "label": "in the current team" },
+      { "value": 70, "prefix": "~", "suffix": "%", "label": "reduction in XML report time" },
+      { "value": 5, "prefix": "", "suffix": "+ yrs", "label": "as Tech Lead" }
+    ]
+  },
+  "highlights": {
+    "title": "Highlights",
+    "items": [
+      {
+        "icon": "xml",
+        "title": "XML Report Migration",
+        "description": "Worked on the migration of XML report generation from a legacy Oracle Forms system to .NET Web.",
+        "metric": "~70% less generation time"
+      },
+      {
+        "icon": "db",
+        "title": "Oracle Optimization",
+        "description": "Optimized Oracle queries and redesigned screens, using AI-assisted query tuning, so specific filters return large datasets in seconds.",
+        "metric": "Results in seconds"
+      },
+      {
+        "icon": "team",
+        "title": "Technical Leadership",
+        "description": "Support a team of ~20 developers and a third-party consultancy on design patterns, architecture, version control and branching.",
+        "metric": "~20 devs + consultancy"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "company": "Unimed",
+        "role": "Software Engineer / Tech Lead",
+        "period": "Apr 2021 – present",
+        "default_open": true,
+        "bullets": [
+          "Tech Lead on Notus, a billing and auditing platform for healthcare claims under the Brazilian TISS standard, working with about 20 developers plus a third-party consultancy. .NET/C# backend, Angular frontend and message-driven microservices.",
+          "Worked on the migration of XML report generation from a legacy Oracle Forms system to .NET Web, cutting generation time by about 70%.",
+          "Optimize Oracle queries and redesign screens, using AI-assisted tuning, so specific filters return large datasets in seconds.",
+          "Build and maintain .NET APIs with Dapper and RabbitMQ-based microservices, plus Redis integrations and production log analysis.",
+          "Mentor the team and the consultancy on design patterns, development standards, architecture, version control and branching, and run code reviews.",
+          "Work with business analysts on requirements review and product decisions.",
+          "Manage pipelines, pull requests and branches in Azure DevOps."
+        ]
+      },
+      {
+        "company": "Festval",
+        "role": "Full-stack Developer II",
+        "period": "Jul 2020 – Apr 2021",
+        "default_open": true,
+        "bullets": [
+          "Built full-stack web systems from requirements to delivery, using Node.js/TypeScript on the backend and React on the frontend.",
+          "Developed Node.js and TypeScript APIs and React interfaces with Material UI and Bootstrap.",
+          "Modeled and queried OracleDB and MySQL databases, and integrated logging and data in MongoDB.",
+          "Led requirements analysis and specification with business teams and organized work in Scrum using Trello.",
+          "Delivered [FILL IN: main project/system], which [FILL IN: result]."
+        ]
+      },
+      {
+        "company": "Faculdade São Braz",
+        "role": "Full-stack Developer II",
+        "period": "Aug 2019 – Jul 2020",
+        "default_open": false,
+        "bullets": [
+          "Developed and maintained academic and administrative systems in C#/.NET with SQL Server, applying design patterns.",
+          "Implemented features with Entity Framework and DBML, and built SQL Server queries and routines.",
+          "Built UIs with AngularJS and Vue.js, plus jQuery, HTML5, CSS3 and Bootstrap.",
+          "Created Power BI reports and dashboards for [FILL IN: area/audience].",
+          "Used TFS and Azure for version control and delivery, and took part in requirements analysis and specification."
+        ]
+      },
+      {
+        "company": "Autom Tech",
+        "role": "Full-stack Developer I",
+        "period": "Nov 2018 – Aug 2019",
+        "default_open": false,
+        "bullets": [
+          "Worked on Java projects and backend services for the clients Finaxis and RCI, including Oracle database maintenance.",
+          "Placed at Faculdade São Braz as Systems Analyst and .NET Mid-level Developer."
+        ]
+      },
+      {
+        "company": "Sofhar",
+        "role": "Development Intern",
+        "period": "Oct 2017 – Oct 2018",
+        "default_open": false,
+        "bullets": [
+          "Developed in .NET C# with Entity Framework (Code First) and SQL Server, writing queries and stored procedures, plus web interfaces with HTML5, JavaScript and CSS3.",
+          "Worked in a CMMI Level 3 process environment."
+        ]
+      },
+      {
+        "company": "Cinq Technologies",
+        "role": "Development Intern",
+        "period": "May 2017 – Oct 2017",
+        "default_open": false,
+        "bullets": [
+          "Worked with Java EE, Maven, WebLogic and SOA, and with ASP.NET C#, across web frontend and backend.",
+          "Gained hands-on exposure to Scrum and agile methodologies."
+        ]
+      },
+      {
+        "company": "Alugarjá.com",
+        "role": "Development Intern",
+        "period": "Oct 2016 – Jan 2017",
+        "default_open": false,
+        "bullets": [
+          "Contributed to a real estate listings portal in PHP and MySQL, building an integration class that parsed an XML feed and automatically registered properties, scheduled via cron jobs."
+        ]
+      }
+    ]
+  },
+  "tech": {
+    "title": "Technologies",
+    "groups": [
+      {
+        "label": "Backend",
+        "items": [
+          { "name": ".NET / C#", "primary": true },
+          { "name": "Dapper", "primary": true },
+          { "name": "Entity Framework", "primary": false },
+          { "name": "Node.js", "primary": false },
+          { "name": "TypeScript", "primary": false },
+          { "name": "Java", "primary": false }
+        ]
+      },
+      {
+        "label": "Frontend",
+        "items": [
+          { "name": "Angular", "primary": true },
+          { "name": "TypeScript", "primary": false },
+          { "name": "React", "primary": false },
+          { "name": "HTML5", "primary": false },
+          { "name": "CSS3", "primary": false },
+          { "name": "Bootstrap", "primary": false },
+          { "name": "Material UI", "primary": false }
+        ]
+      },
+      {
+        "label": "Data",
+        "items": [
+          { "name": "Oracle", "primary": true },
+          { "name": "Redis", "primary": true },
+          { "name": "MongoDB", "primary": false },
+          { "name": "MySQL", "primary": false },
+          { "name": "SQL Server", "primary": false }
+        ]
+      },
+      {
+        "label": "Messaging & Architecture",
+        "items": [
+          { "name": "RabbitMQ", "primary": true },
+          { "name": "Microservices", "primary": false },
+          { "name": "Design Patterns", "primary": false }
+        ]
+      },
+      {
+        "label": "DevOps & Process",
+        "items": [
+          { "name": "Azure DevOps", "primary": false },
+          { "name": "Git", "primary": false },
+          { "name": "TFS", "primary": false },
+          { "name": "Scrum", "primary": false },
+          { "name": "CMMI", "primary": false }
+        ]
+      },
+      {
+        "label": "Other",
+        "items": [
+          { "name": "Power BI", "primary": false },
+          { "name": "XML Integrations", "primary": false }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Personal Projects",
+    "items": [
+      {
+        "name": "Finance App",
+        "stack": "React · TypeScript · Vite · Go · Gin · MongoDB",
+        "description": "Personal finance management app with a React, TypeScript and Vite frontend and a Go, Gin and MongoDB backend.",
+        "url": "https://github.com/GabrielAugustoNC/personal-financial-app",
+        "cta": "View repository"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education & Achievements",
+    "items": [
+      {
+        "type": "degree",
+        "institution": "Unicesumar",
+        "course": "Systems Analysis and Development",
+        "period": "2016 – 2018"
+      },
+      {
+        "type": "technical",
+        "institution": "ETEC — São Paulo State Technical School",
+        "course": "IT Technician + High School",
+        "period": "2013 – 2015"
+      },
+      {
+        "type": "award",
+        "institution": "SESI Hackathon",
+        "course": "2nd place — \"Modern Web Development\"",
+        "period": "Mar 2017"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's talk?",
+    "cta_linkedin": "LinkedIn",
+    "cta_copy_email": "Copy email",
+    "copied": "Copied!",
+    "footer": "Gabriel Augusto Nunes Carneiro"
+  }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://GabrielAugustoNC.github.io/sitemap.xml
